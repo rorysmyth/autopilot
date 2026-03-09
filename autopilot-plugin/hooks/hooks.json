@@ -1,0 +1,9 @@
+{
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "script": "./scripts/check-autopilot.sh",
+      "description": "Check for .autopilot/ directory and notify about vision session"
+    }
+  ]
+}

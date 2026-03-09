@@ -1,0 +1,27 @@
+{
+  "name": "autopilot",
+  "version": "2.0.0",
+  "description": "Autonomous product development with two-loop UXR architecture",
+  "commands": [
+    {
+      "name": "autopilot-vision",
+      "description": "Conduct a guided product vision session",
+      "file": "../commands/autopilot-vision.md"
+    },
+    {
+      "name": "autopilot-brief",
+      "description": "Create a feature brief for post-ship iteration",
+      "file": "../commands/autopilot-brief.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "autopilot-context",
+      "description": "Auto-loads project context when .autopilot/ exists",
+      "path": "../skills/autopilot-context"
+    }
+  ],
+  "hooks": {
+    "file": "../hooks/hooks.json"
+  }
+}
